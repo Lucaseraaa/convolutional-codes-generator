@@ -1,19 +1,28 @@
 #include <iostream>
+#include <string>
 #include "ConvolutionalCodesGenerator.h"
 
 using namespace std;
 
-int main(){
+int main() {
+    string bits;
+    cout << "Inserisci la sequenza di bit (es. 11101): ";
+    cin >> bits;
 
     ConvolutionalCodesGenerator cnv;
 
-    cout << "R1: " << cnv.next(1) << endl;
-    cout << "R2: " << cnv.next(1) << endl;
-    cout << "R3: " << cnv.next(1) << endl;
-    cout << "R4: " << cnv.next(0) << endl;
-    cout << "R5: " << cnv.next(1) << endl;
+    for (size_t k = 0; k < bits.size(); ++k) {
+        char ch = bits[k];
+        if (ch != '0' && ch != '1') {
+            cerr << "Carattere non valido ignorato: '" << ch << "'" << endl;
+            continue;
+        }
 
-    cout << cnv << endl;
+        bool a_k = (ch == '1');
+        bool c_k = cnv.next(a_k);
 
+        cout << "Step " << k << " | a: " << a_k << " | c: " << c_k << " | " << cnv << endl;
+    }
 
+    return 0;
 }

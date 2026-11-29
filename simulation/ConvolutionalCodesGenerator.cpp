@@ -52,13 +52,13 @@ bool ConvolutionalCodesGenerator::next(bool a_k){
  * Operator used to subscribe cout and print the value of the SHIFT REGISTER
  */
 ostream& operator<<(ostream& os, const ConvolutionalCodesGenerator& gen) {
-    os << "aBuffer (15..0): ";
-    for (int i = 15; i >= 0; --i) {
+    os << "aBuffer (6..0): ";
+    for (int i = 6; i >= 0; --i) {
         os << gen.getBit(gen.aBuffer, i);
     }
 
-    os << " | cBuffer (15..0): ";
-    for (int i = 15; i >= 0; --i) {
+    os << " | cBuffer (11..0): ";
+    for (int i = 11; i >= 0; --i) {
         os << gen.getBit(gen.cBuffer, i);
     }
 
