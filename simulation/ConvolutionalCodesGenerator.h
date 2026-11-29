@@ -18,7 +18,7 @@ class ConvolutionalCodesGenerator{
         // output c buffer
         u_int16_t cBuffer;
 
-        bool getBit(u_int16_t buf, int i);
+        bool getBit(u_int16_t buf, int i) const;
     
     public:
 
@@ -26,6 +26,7 @@ class ConvolutionalCodesGenerator{
         void reset();
         bool next(bool a_k);
         void setBit(u_int16_t& buf, int i, bool value);
+        friend ostream& operator<<(ostream& os, const ConvolutionalCodesGenerator& gen);
 
 
 };
