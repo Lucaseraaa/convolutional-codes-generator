@@ -9,6 +9,7 @@ entity CNV is
         A_BUFFER_LENGHT : positive := 5;
         C_BUFFER_LENGHT : positive := 11
     );
+
     port (
 
         -- Signals
@@ -114,6 +115,7 @@ begin
             o_valid <= '0';
         elsif rising_edge(clk) then
             o_valid <= '0';
+            c_k     <= '0';
             if i_valid = '1' then
                 a_k_out <= a_k_in;
                 c_k     <= xor_result;
