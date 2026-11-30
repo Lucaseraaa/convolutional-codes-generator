@@ -22,3 +22,51 @@ sim:/base_simulation_tb/c_k_out_ext \
 sim:/base_simulation_tb/o_valid_ext \
 sim:/base_simulation_tb/testing
 run -all
+quit -sim
+# End time: 20:15:44 on Nov 30,2026, Elapsed time: 0:57:56
+# Errors: 0, Warnings: 1
+# Compile of code_generator.vhd was successful.
+# Compile of convolutional.vhd was successful.
+# Compile of shift_register.vhd was successful.
+# Compile of base_simulation_tb.vhd was successful.
+# Compile of dff_n.vhd was successful.
+# Compile of sequence_input_simulation_tb.vhd was successful.
+# 6 compiles, 0 failed with no errors.
+vsim work.sequence_input_simulation_tb
+# vsim work.sequence_input_simulation_tb 
+# Start time: 20:16:31 on Nov 30,2026
+# Loading std.standard
+# ** Error: (vsim-3173) Entity '/home/lserafini/vhdl/course_proj/convolutional-codes-generator/work.sequence_input_simulation_tb' has no architecture.
+# Error loading design
+# End time: 20:16:31 on Nov 30,2026, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 3
+# Compile of code_generator.vhd was successful.
+# Compile of convolutional.vhd was successful.
+# Compile of shift_register.vhd was successful.
+# Compile of base_simulation_tb.vhd was successful.
+# Compile of dff_n.vhd was successful.
+# Compile of sequence_input_simulation_tb.vhd was successful.
+# 6 compiles, 0 failed with no errors.
+vsim work.sequence_input_simulation_tb
+# vsim work.sequence_input_simulation_tb 
+# Start time: 20:17:47 on Nov 30,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.sequence_input_simulation_tb(beh)
+# Loading work.cnv(struct)
+# Loading work.dff_n(struct)
+# Loading work.shift_reg_n(struct)
+# Loading work.conv_generator(beh)
+# WARNING: No extended dataflow license exists
+add wave -position insertpoint  \
+sim:/sequence_input_simulation_tb/clk \
+sim:/sequence_input_simulation_tb/reset \
+sim:/sequence_input_simulation_tb/a_k_in_ext \
+sim:/sequence_input_simulation_tb/i_valid_ext \
+sim:/sequence_input_simulation_tb/a_k_out_ext \
+sim:/sequence_input_simulation_tb/c_k_out_ext \
+sim:/sequence_input_simulation_tb/o_valid_ext \
+sim:/sequence_input_simulation_tb/testing
+run -all
