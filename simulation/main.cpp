@@ -24,5 +24,7 @@ int main() {
         cout << "Step " << k << " | a: " << a_k << " | c: " << c_k << " | " << cnv << endl;
     }
 
+    cnv.showStream();
+
     return 0;
 }
