@@ -144,6 +144,7 @@ begin
         elsif rising_edge(clk) then
             o_valid <= '0';
             c_k     <= '0';
+            a_k_out <= '0';
             if i_valid_reg = '1' then
                 a_k_out <= a_in_reg;
                 c_k     <= xor_result;

@@ -27,6 +27,6 @@ architecture BEH of CONV_GENERATOR is
 
 begin
 
-    conv_output <= (c_latest(8) xor c_latest(10)) xor (a_in xor (a_latest(3) xor a_latest(4)));
+    conv_output <= (c_latest(7) xor c_latest(9)) xor (a_in xor (a_latest(2) xor a_latest(3)));  
 
 end architecture;

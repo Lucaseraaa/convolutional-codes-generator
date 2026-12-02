@@ -115,3 +115,91 @@ run -all
 quit -sim
 # End time: 17:43:46 on Dec 02,2026, Elapsed time: 0:00:40
 # Errors: 0, Warnings: 2
+# Compile of code_generator.vhd was successful.
+# Compile of convolutional.vhd was successful.
+# Compile of shift_register.vhd was successful.
+# Compile of base_simulation_tb.vhd was successful.
+# Compile of dff_n.vhd was successful.
+# Compile of sequence_input_simulation_tb.vhd was successful.
+# Compile of code_generator_tb.vhd was successful.
+# Compile of complete_message_1_tb.vhd failed with 3 errors.
+# 8 compiles, 1 failed with 3 errors.
+# Compile of code_generator.vhd was successful.
+# Compile of convolutional.vhd was successful.
+# Compile of shift_register.vhd was successful.
+# Compile of base_simulation_tb.vhd was successful.
+# Compile of dff_n.vhd was successful.
+# Compile of sequence_input_simulation_tb.vhd was successful.
+# Compile of code_generator_tb.vhd was successful.
+# Compile of complete_message_1_tb.vhd was successful.
+# 8 compiles, 0 failed with no errors.
+vsim work.complete_message_1_tb
+# vsim work.complete_message_1_tb 
+# Start time: 18:22:53 on Dec 02,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.complete_message_1_tb(beh)
+# Loading work.cnv(struct)
+# Loading work.dff_n(struct)
+# Loading work.shift_reg_n(struct)
+# Loading work.conv_generator(beh)
+# WARNING: No extended dataflow license exists
+add wave -position insertpoint  \
+sim:/complete_message_1_tb/clk \
+sim:/complete_message_1_tb/reset \
+sim:/complete_message_1_tb/a_k_in_ext \
+sim:/complete_message_1_tb/i_valid_ext \
+sim:/complete_message_1_tb/a_k_out_ext \
+sim:/complete_message_1_tb/c_k_out_ext \
+sim:/complete_message_1_tb/o_valid_ext \
+sim:/complete_message_1_tb/testing
+run -all
+quit -sim
+# End time: 18:28:02 on Dec 02,2026, Elapsed time: 0:05:09
+# Errors: 0, Warnings: 4
+# Compile of code_generator.vhd was successful.
+# Compile of convolutional.vhd failed with 2 errors.
+# Compile of shift_register.vhd was successful.
+# Compile of base_simulation_tb.vhd was successful.
+# Compile of dff_n.vhd was successful.
+# Compile of sequence_input_simulation_tb.vhd was successful.
+# Compile of code_generator_tb.vhd was successful.
+# Compile of complete_message_1_tb.vhd was successful.
+# 8 compiles, 1 failed with 2 errors.
+# Compile of code_generator.vhd was successful.
+# Compile of convolutional.vhd was successful.
+# Compile of shift_register.vhd was successful.
+# Compile of base_simulation_tb.vhd was successful.
+# Compile of dff_n.vhd was successful.
+# Compile of sequence_input_simulation_tb.vhd was successful.
+# Compile of code_generator_tb.vhd was successful.
+# Compile of complete_message_1_tb.vhd was successful.
+# 8 compiles, 0 failed with no errors.
+vsim work.complete_message_1_tb
+# vsim work.complete_message_1_tb 
+# Start time: 18:28:22 on Dec 02,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.complete_message_1_tb(beh)
+# Loading work.cnv(struct)
+# Loading work.dff_n(struct)
+# Loading work.shift_reg_n(struct)
+# Loading work.conv_generator(beh)
+# WARNING: No extended dataflow license exists
+add wave -position insertpoint  \
+sim:/complete_message_1_tb/clk \
+sim:/complete_message_1_tb/reset \
+sim:/complete_message_1_tb/a_k_in_ext \
+sim:/complete_message_1_tb/i_valid_ext \
+sim:/complete_message_1_tb/a_k_out_ext \
+sim:/complete_message_1_tb/c_k_out_ext \
+sim:/complete_message_1_tb/o_valid_ext \
+sim:/complete_message_1_tb/testing
+run -all
+quit -sim
+# End time: 18:30:30 on Dec 02,2026, Elapsed time: 0:02:08
+# Errors: 0, Warnings: 3
